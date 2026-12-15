@@ -14,7 +14,7 @@ A command-line Python data scraper that fetches financial data for one or more s
 
 `Python` `Web Scraping` `DOM Parsing`
 ### Portfolio Site - [link](https://adiahite.github.io/adiahite-portfolio/)
-`Web Development` `HTML/CSS` 'JavaScript`
+`Web Development` `HTML/CSS` `JavaScript`
 
 
 ## Learning This Year
