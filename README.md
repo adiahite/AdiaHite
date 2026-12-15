@@ -1,4 +1,4 @@
-# Adia Hite
+# [Adia Hite](https://adiahite.github.io/adiahite-portfolio/)
 Hello! I'm in my second year of Computer Science at North Idaho College. I'm working towards a bachelor's, with the hopes of entering into a career in the field of data/statistical analysis and research. 
 ## 2026 Projects
 ### Duck Hunting - [repository](https://github.com/Pethomps/DuckHunting)
@@ -9,6 +9,13 @@ Primary contributor on this point and shoot game project, implementing graphical
 Tic-tac-toe game made using LC3 assembly language, demonstrating understanding of low-level programming and memory management. Includes subroutines, input/output, memory management, and branching.
 
 `LC3` `Assembly`
+### Global Stock Indices Scraper - [repository](https://github.com/adiahite/yahooFinance-Scraper/tree/master)
+A command-line Python data scraper that fetches financial data for one or more stock ticker symbols from Yahoo Finances World Indices, saving the results locally.
+
+`Python` `Web Scraping` `DOM Parsing`
+### Portfolio Site - [link](https://adiahite.github.io/adiahite-portfolio/)
+`Web Development` `HTML/CSS` 'JavaScript`
+
 
 ## Learning This Year
 ### Programming Languages
