@@ -16,19 +16,6 @@ A command-line Python data scraper that fetches financial data for one or more s
 ### Portfolio Site - [link](https://adiahite.github.io/adiahite-portfolio/)
 `Web Development` `HTML/CSS` `JavaScript`
 
-
-## Learning This Year
-### Programming Languages
-- C
-- Javascript/CCS/HTML
-- Python
-- ML, Prolog
-### Concepts
-- Networking
-- Shell programming
-- System programming
-- Interprocess Communication
-
 ## Thanks for checking out my page!
 
 <!--
