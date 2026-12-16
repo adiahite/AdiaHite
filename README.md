@@ -9,7 +9,7 @@ Primary contributor on this point and shoot game project, implementing graphical
 Tic-tac-toe game made using LC3 assembly language, demonstrating understanding of low-level programming and memory management. Includes subroutines, input/output, memory management, and branching.
 
 `LC3` `Assembly`
-### Global Stock Indices Scraper - [repository](https://github.com/adiahite/yahooFinance-Scraper/tree/master)
+### Global Stock Indices Scraper - [repository](https://github.com/adiahite/IndicesScraper-YahooFinance)
 A command-line Python data scraper that fetches financial data for one or more stock ticker symbols from Yahoo Finances World Indices, saving the results locally.
 
 `Python` `Web Scraping` `DOM Parsing`
